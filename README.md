@@ -4,7 +4,7 @@
 
 Building AI that runs on your hardware, with your data, under your control.
 
-First-year B.E. Computer Science at Thapar. 18 public repos, 1,767 GitHub contributions in the last year.
+First-year B.E. Computer Engineering at Thapar. 18 public repos, 1,767 GitHub contributions in the last year.
 
 ## Right now
 
