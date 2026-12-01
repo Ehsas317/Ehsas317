@@ -45,4 +45,4 @@ Python · TypeScript · JavaScript · React · Express · MLX · Ollama · Chrom
 
 ## Work with me
 
-Co-building local-first AI or agent infrastructure, contributing to people-helper or Brain Loader, or trying a tool and telling me where it breaks: open an issue or message me on [LinkedIn](https://www.linkedin.com/in/ehsassethi) · [ehsassethi317@gmail.com](mailto:ehsassethi317@gmail.com)
+Co-building local-first AI or agent infrastructure, contributing to people-helper or Brain Loader, or trying a tool and telling me where it breaks: open an issue or message me on [LinkedIn](https://www.linkedin.com/in/ehsassethi) · [ehsassethi@gmail.com](mailto:ehsassethi@gmail.com)
